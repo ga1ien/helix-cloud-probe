@@ -5,6 +5,7 @@
   "description": "Throwaway Helix door=cloud probe. Not a product.",
   "scripts": {
     "start": "node hello.js",
-    "hello": "node hello.js"
+    "hello": "node hello.js",
+    "door": "node door.js"
   }
 }
